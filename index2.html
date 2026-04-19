@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+        <!-- Fontes Google -->
+        <link href="https://fonts.googleapis.com" rel="preconnect"/>
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+        <!-- Tailwind CDN -->
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+        <script id="tailwind-config">
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "on-primary-fixed": "#001b3d",
+                            "on-error": "#ffffff",
+                            "secondary-fixed": "#dee1ff",
+                            "tertiary-fixed": "#cbebce",
+                            "surface-container": "#e9f0e1",
+                            "surface": "#f5fced",
+                            "on-surface": "#171d14",
+                            "inverse-on-surface": "#ecf3e4",
+                            "primary-container": "#1b365d",
+                            "on-surface-variant": "#44474e",
+                            "surface-container-highest": "#dee5d6",
+                            "on-background": "#171d14",
+                            "error-container": "#ffdad6",
+                            "surface-container-lowest": "#ffffff",
+                            "secondary": "#284cdb",
+                            "error": "#ba1a1a",
+                            "surface-bright": "#f5fced",
+                            "surface-tint": "#465f88",
+                            "primary-fixed-dim": "#aec7f7",
+                            "on-error-container": "#93000a",
+                            "on-primary-container": "#87a0cd",
+                            "on-secondary-fixed": "#001258",
+                            "on-primary": "#ffffff",
+                            "inverse-surface": "#2c3228",
+                            "on-secondary": "#ffffff",
+                            "primary-fixed": "#d6e3ff",
+                            "on-tertiary-container": "#89a78d",
+                            "outline": "#74777f",
+                            "on-tertiary": "#ffffff",
+                            "background": "#f5fced",
+                            "surface-dim": "#d5dcce",
+                            "outline-variant": "#c4c6cf",
+                            "surface-variant": "#dee5d6",
+                            "tertiary-container": "#223c28",
+                            "on-tertiary-fixed": "#06200f",
+                            "on-tertiary-fixed-variant": "#324d38",
+                            "on-secondary-container": "#fffbff",
+                            "secondary-fixed-dim": "#b9c3ff",
+                            "surface-container-low": "#eff6e7",
+                            "secondary-container": "#4767f5",
+                            "tertiary": "#0c2614",
+                            "surface-container-high": "#e3ebdc",
+                            "tertiary-fixed-dim": "#b0ceb3",
+                            "primary": "#002046",
+                            "on-primary-fixed-variant": "#2e476f",
+                            "inverse-primary": "#aec7f7",
+                            "on-secondary-fixed-variant": "#0033c2"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "1.5rem",
+                            "full": "9999px"
+                        },
+                        "fontFamily": {
+                            "headline": ["Noto Serif"],
+                            "body": ["Plus Jakarta Sans"],
+                            "label": ["Plus Jakarta Sans"]
+                        }
+                    }
+                }
+            }
+        </script>
+
+        <!-- Estilos customizados -->
+        <link rel="stylesheet" href="./css/style2.css"/>
+    </head>
+    <body class="bg-surface text-on-surface selection:bg-secondary-fixed">
+
+        <!-- TopNavBar -->
+        <nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl">
+            <div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+                <div class="text-2xl font-serif italic text-[#002046] dark:text-blue-100">Lidia Carvalho</div>
+                <div class="hidden md:flex gap-10 items-center">
+                    <a class="text-[#002046]/70 dark:text-blue-100/60 font-medium hover:text-[#284cdb] transition-colors duration-300" href="#">Specialties</a>
+                    <a class="text-[#002046]/70 dark:text-blue-100/60 font-medium hover:text-[#284cdb] transition-colors duration-300" href="#">Approach</a>
+                    <a class="text-[#284cdb] dark:text-blue-400 font-bold border-b-2 border-[#284cdb] pb-1" href="#">About</a>
+                    <a class="text-[#002046]/70 dark:text-blue-100/60 font-medium hover:text-[#284cdb] transition-colors duration-300" href="#">Contact</a>
+                    <button class="bg-primary-container text-on-secondary-container px-8 py-3 rounded-full font-medium hover:bg-primary transition-all duration-500">Book Session</button>
+                </div>
+                <button class="md:hidden text-primary">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </nav>
+
+        <main class="pt-32">
+
+            <!-- Hero Section: Intentional Asymmetry -->
+            <section class="max-w-7xl mx-auto px-8 mb-32">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                    <div class="md:col-span-7 order-2 md:order-1">
+                        <span class="text-secondary font-semibold tracking-widest uppercase text-sm mb-4 block">The Sanctuary Atelier</span>
+                        <h1 class="text-5xl md:text-7xl font-serif text-primary leading-[1.1] mb-8 tracking-tight">
+                            Crafting a space where <br/>
+                            <span class="italic font-normal">healing finds a home.</span>
+                        </h1>
+                        <p class="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                            I am Lidia Carvalho, a psychotherapist dedicated to the art of emotional restoration. My practice is built on the belief that therapy should feel less like a clinical appointment and more like a return to oneself.
+                        </p>
+                    </div>
+                    <div class="md:col-span-5 order-1 md:order-2 relative">
+                        <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl z-10 relative">
+                            <img class="w-full h-full object-cover" alt="Professional portrait of Lidia Carvalho, a middle-aged woman with a warm, empathetic smile, wearing elegant neutral clothing, soft indoor natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfZkBxgKZcdC8UIVFdxCYLv4Fl-s1JYP96Jtk1TbN71NHdszCztdL1W97AkxL2Q0MWGdjakd69cn60GMbhfOsHZ-WMFh0y4whmCouTRixfyDH30wNjzHCJbHiJxvMNFeuG_1u9Qbny6--rpTP4SFfvD7oMG6gS3Y82ybdY2kRpQRKm2jkyLrLfv_BoZiqqkSWy8e9LE-6SSyvbq4JTwu1S8WgXJe42R60W9KZR847mXpfahrv4EnyT1aCc59qpeAO8G1maY4ZDseU"/>
+                        </div>
+                        <div class="absolute -bottom-8 -left-8 w-48 h-48 bg-surface-container rounded-full -z-0"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- The Sanctuary Concept: High-end Editorial Layout -->
+            <section class="bg-surface-container-low py-32">
+                <div class="max-w-7xl mx-auto px-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-start">
+                        <div class="relative">
+                            <div class="asymmetric-bleed aspect-square md:aspect-[3/4] rounded-xl overflow-hidden">
+                                <img class="w-full h-full object-cover" alt="Interior of a serene, minimalist therapy room with soft linen textures, a large window showing green leaves, and warm afternoon sunbeams" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHNs1O5LkxhJUsICpNquAe53NTYenONmTPZxMiP3WC4kheS0gPEhQhKrSLqvvNCAviA25hDl7JVGRGYAAfrC8kc-LGKb4RxBtyT7LOYQoZZkTTZPSmT1m12VQmkP9os-YcyivjB8R7P8g2Dfpnv5DZSLafE4WwrM5W4Kvk4nbfoEUDW3uU4ppcNsr2H1x3l0z4UoPBd9vlA22j9mdvQkHcEXKdKE1yYHhX0TJIiODfvRUyWcNL_kIFdApB6BR8Yhfo4eqFFsnpMDo"/>
+                            </div>
+                            <div class="absolute top-12 -right-12 bg-surface-container-lowest p-8 rounded-xl shadow-lg max-w-xs hidden md:block">
+                                <p class="font-serif italic text-primary-container text-xl leading-relaxed">
+                                    "In the quiet between words, the most profound healing begins."
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col justify-center h-full">
+                            <h2 class="text-4xl font-serif text-primary mb-10 leading-tight">Philosophy of The Sanctuary</h2>
+                            <div class="space-y-8 text-on-surface-variant leading-relaxed text-lg">
+                                <p>
+                                    Traditional mental health care often feels sterile. In my "Sanctuary Atelier," we treat your narrative as a piece of fine art—complex, valuable, and deserving of a curated environment.
+                                </p>
+                                <p>
+                                    We move beyond symptom management toward <strong>holistic flourishing</strong>. Here, the boundaries of the clinical world soften into a professional partnership rooted in mutual respect and creative inquiry.
+                                </p>
+                                <div class="pt-6">
+                                    <ul class="space-y-4">
+                                        <li class="flex items-start gap-4">
+                                            <span class="material-symbols-outlined text-secondary mt-1">shrine</span>
+                                            <span>Focus on deep narrative work and systemic integration.</span>
+                                        </li>
+                                        <li class="flex items-start gap-4">
+                                            <span class="material-symbols-outlined text-secondary mt-1">spa</span>
+                                            <span>Environmentally conscious space designed for nervous system regulation.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Professional Background: Bento Grid Pattern -->
+            <section class="py-32 max-w-7xl mx-auto px-8">
+                <div class="text-center mb-20">
+                    <h2 class="text-4xl font-serif text-primary mb-4">Academic &amp; Clinical Foundation</h2>
+                    <div class="w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Large Card -->
+                    <div class="md:col-span-2 bg-surface-container-lowest p-10 rounded-xl hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+                        <div>
+                            <span class="material-symbols-outlined text-4xl text-primary mb-6">school</span>
+                            <h3 class="text-2xl font-serif text-primary mb-4">Doctorate in Clinical Psychology</h3>
+                            <p class="text-on-surface-variant leading-relaxed">
+                                My doctoral research focused on the intersection of aesthetic environments and trauma recovery. This foundation informs every aspect of how I structure our sessions today.
+                            </p>
+                        </div>
+                        <div class="mt-12 flex gap-4 overflow-x-auto pb-2">
+                            <span class="px-4 py-2 bg-surface-container rounded-full text-sm font-medium whitespace-nowrap">Yale University Alumna</span>
+                            <span class="px-4 py-2 bg-surface-container rounded-full text-sm font-medium whitespace-nowrap">Board Certified</span>
+                            <span class="px-4 py-2 bg-surface-container rounded-full text-sm font-medium whitespace-nowrap">Published Author</span>
+                        </div>
+                    </div>
+                    <!-- Secondary Card -->
+                    <div class="bg-primary-container p-10 rounded-xl text-on-primary-container flex flex-col justify-center items-center text-center">
+                        <div class="text-5xl font-serif mb-2">15+</div>
+                        <div class="text-lg uppercase tracking-widest font-medium opacity-80">Years of Practice</div>
+                        <div class="mt-8 text-sm leading-relaxed opacity-90">
+                            Dedicated to serving individuals navigating high-stakes transitions and existential shifts.
+                        </div>
+                    </div>
+                    <!-- Small Cards -->
+                    <div class="bg-surface-container p-8 rounded-xl flex items-center gap-6">
+                        <div class="bg-surface-container-lowest w-14 h-14 rounded-full flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">groups</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary">Systemic Training</h4>
+                            <p class="text-sm text-on-surface-variant">Focusing on relational dynamics and family legacy.</p>
+                        </div>
+                    </div>
+                    <div class="bg-surface-container p-8 rounded-xl flex items-center gap-6">
+                        <div class="bg-surface-container-lowest w-14 h-14 rounded-full flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">verified</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary">Advanced Ethics</h4>
+                            <p class="text-sm text-on-surface-variant">Uncompromising commitment to patient privacy and safety.</p>
+                        </div>
+                    </div>
+                    <div class="bg-surface-container p-8 rounded-xl flex items-center gap-6">
+                        <div class="bg-surface-container-lowest w-14 h-14 rounded-full flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">psychology</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary">CBT &amp; Psychodynamic</h4>
+                            <p class="text-sm text-on-surface-variant">A hybrid approach blending logic with deep exploration.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Personal Touches: Glassmorphism / Trust Building -->
+            <section class="py-32 relative overflow-hidden">
+                <div class="absolute inset-0 -z-10">
+                    <img class="w-full h-full object-cover opacity-10" alt="Dreamy out-of-focus background of a botanical garden with soft dappled sunlight and green leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNkVj1bwRaco0S8r5oDrmoehFH4z-WyIlDEITU0dw6uBXnWQ20Kp1sNFM2qWDEvDzZF7YIssHWRpG8LLcbIwtYzT8qaU0doq520GeJNTLMSWx3BqgKWV7dU8bpeas0dOjFqsarjJlefXWGEpSlq5msB2me0VlsMpNWDlsUuEqsW_n7fmDzYRMwLmzdPD1WysYZ-bxt7FC3bjrHHzPQv2-h4Wd6rUjjBH-GcB4gDtU4xnqlb4nSAwHr8-PtBTiK3d6XYD2Jrzowstw"/>
+                </div>
+                <div class="max-w-4xl mx-auto px-8 text-center">
+                    <h2 class="text-4xl font-serif text-primary mb-12">Beyond the Professional</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-left">
+                        <div class="bg-white/40 backdrop-blur-md p-8 rounded-xl border border-white/20">
+                            <h4 class="font-serif text-xl text-primary mb-4 flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary">menu_book</span>
+                                The Quiet Hours
+                            </h4>
+                            <p class="text-on-surface-variant leading-relaxed">
+                                When I'm not in the atelier, you'll likely find me in my garden or lost in a classic novel. These moments of quiet restoration are where I refill my own reservoir, ensuring I can show up fully for our work together.
+                            </p>
+                        </div>
+                        <div class="bg-white/40 backdrop-blur-md p-8 rounded-xl border border-white/20">
+                            <h4 class="font-serif text-xl text-primary mb-4 flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary">palette</span>
+                                Creative Expression
+                            </h4>
+                            <p class="text-on-surface-variant leading-relaxed">
+                                I believe everyone has a creative core. For me, it's watercolor painting. It teaches me patience, the beauty of mistakes, and the importance of letting things flow—lessons I bring into every session.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="max-w-5xl mx-auto px-8 mb-32">
+                <div class="bg-primary text-on-primary p-16 rounded-xl text-center relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h2 class="text-4xl font-serif mb-6 italic">Begin your journey to resonance.</h2>
+                        <p class="text-lg opacity-80 mb-10 max-w-xl mx-auto">
+                            Choosing a therapist is a significant step. I offer a brief discovery call to see if our paths align.
+                        </p>
+                        <button class="bg-surface-container-lowest text-primary px-12 py-4 rounded-full font-bold hover:bg-secondary hover:text-white transition-all duration-500">
+                            Schedule a Discovery Call
+                        </button>
+                    </div>
+                    <!-- Decorative elements -->
+                    <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-secondary/20 rounded-full blur-3xl"></div>
+                    <div class="absolute -top-24 -left-24 w-64 h-64 bg-tertiary/20 rounded-full blur-3xl"></div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="w-full py-16 px-8 mt-20 bg-[#f5fced] dark:bg-[#0c2614]">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto">
+                <div class="flex flex-col gap-6">
+                    <div class="text-xl font-serif text-[#002046] dark:text-blue-100">Lidia Carvalho</div>
+                    <p class="text-[#0c2614]/80 dark:text-[#f5fced]/80 text-sm max-w-xs leading-relaxed">
+                        A restorative therapeutic practice providing a sanctuary for mental wellness and personal growth.
+                    </p>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <h4 class="font-bold text-[#0c2614] dark:text-[#f5fced] uppercase text-xs tracking-widest">Navigation</h4>
+                    <a class="text-[#0c2614]/80 dark:text-[#f5fced]/80 hover:text-[#284cdb] underline decoration-2 underline-offset-4 transition-all" href="#">Privacy Policy</a>
+                    <a class="text-[#0c2614]/80 dark:text-[#f5fced]/80 hover:text-[#284cdb] underline decoration-2 underline-offset-4 transition-all" href="#">Terms of Service</a>
+                    <a class="text-[#0c2614]/80 dark:text-[#f5fced]/80 hover:text-[#284cdb] underline decoration-2 underline-offset-4 transition-all" href="#">Patient Portal</a>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <h4 class="font-bold text-[#0c2614] dark:text-[#f5fced] uppercase text-xs tracking-widest">Connect</h4>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-[#0c2614]/60">mail</span>
+                        <span class="text-[#0c2614]/80 dark:text-[#f5fced]/80">hello@lidiacarvalho.com</span>
+                    </div>
+                    <p class="text-[#0c2614]/60 dark:text-[#f5fced]/60 text-xs mt-8">
+                        © 2024 Lidia Carvalho Sanctuary Atelier. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+</html>
